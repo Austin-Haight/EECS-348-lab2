@@ -10,4 +10,4 @@ prog: $(OBJECTS)
 	$(CC) $(CFLAGS) $<
 
 clean:
-	rm rf *.o
+	rm -rf *.o
